@@ -7,11 +7,11 @@ data = {
     'fever':     [1,0,1,1,0,1,0,0],
     'breathing': [1,0,0,1,0,0,1,0],
     'disease': [
-        'bronchitis',  # 1,1,1
-        'cough',       # 1,0,0
-        'cold',        # 0,1,0
-        'asthma',      # 1,1,1 (but differentiated by pattern below)
-        'cold',        # 0,0,0
+        'bronchitis',  
+        'cough',       
+        'cold',        
+        'asthma',    
+        'cold',        
         'bronchitis',  # 1,1,0
         'asthma',      # 0,0,1
         'cough'        # 1,0,0

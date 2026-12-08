@@ -22,14 +22,11 @@ def result():
     fever = int(request.form['fever'])
     breathing = int(request.form['breathing'])
 
-# 🔥 ML prediction
     disease = predict_disease(cough, fever, breathing)
     location = request.form['location'].lower()
 
     filtered_plants = plants[plants['disease'] == disease]
 
-    # 👇 ADD HERE (doctor filtering)
-    # Doctor filtering (improved)
     filtered_doctors = doctors[
         doctors['location'].str.strip().str.lower() == location.strip().lower()
         ]

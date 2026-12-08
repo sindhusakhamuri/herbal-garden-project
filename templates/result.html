@@ -71,12 +71,10 @@ the following Ayurvedic remedies are recommended.
 
             <p><b>Contact:</b> {{ doc.contact }}</p>
 
-            <!-- 🔥 CALL BUTTON -->
             <a href="tel:{{ doc.contact }}" class="btn btn-success w-100 mb-2">
                  Call Now
             </a>
 
-            <!-- 🔥 MAP BUTTON -->
             <a href="https://www.google.com/maps/search/{{ (doc.hospital + ' ' + doc.address) | replace(' ', '+') }}" target="_blank" class="btn btn-outline-success w-100">
                  View Location
             </a>
